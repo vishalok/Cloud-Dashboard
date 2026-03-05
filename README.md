@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+##Cloud Dashboard
 
-## Getting Started
+A small data visualization dashboard built with Next.js and React to experiment with different visualization libraries and real-time data updates.
 
-First, run the development server:
+I built this project to practice building interactive dashboards with large datasets and real-time updates, similar to what many SaaS products use.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+##Author
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Built by Vishal as a practice project for learning modern React + data visualization dashboards.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##What This Project Demonstrates
+1. Interactive Charts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Using Plotly.js to build interactive charts with zoom, tooltips, and dynamic data.
 
-## Learn More
+2. Custom Visualization with D3
 
-To learn more about Next.js, take a look at the following resources:
+A simple D3 bar chart showing how low-level data visualization can be created using SVG.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Network Graph
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Using Cytoscape.js to visualize relationships between nodes.
 
-## Deploy on Vercel
+This can be useful for:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+system architecture
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+social networks
+
+dependency graphs
+
+4. Large Dataset Rendering
+
+Rendering large lists efficiently using react-window to avoid performance issues.
+5. Real-Time Dashboard
+
+A chart that updates every few seconds to simulate real-time data updates.
+
+##Why I Built This
+
+I wanted to explore how modern dashboards handle:
+
+complex visualizations
+
+large datasets
+
+real-time data
+
+multiple visualization libraries in one project
+
+This project helped me understand how tools like D3, Plotly, and Cytoscape can be used together in a Next.js application.
+
+
+#Possible Improvements
+
+Some things I may add later:
+
+WebSocket based real-time updates
+
+filtering and search
+
+authentication
+
+better dashboard layout
