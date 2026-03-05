@@ -1,64 +1,61 @@
-##Cloud Dashboard
+# Cloud Dashboard
 
-A small data visualization dashboard built with Next.js and React to experiment with different visualization libraries and real-time data updates.
+A small, interactive data visualization dashboard built with **Next.js** and **React**. This project is a playground for experimenting with different visualization libraries and real-time data updates.
 
-I built this project to practice building interactive dashboards with large datasets and real-time updates, similar to what many SaaS products use.
+I built this project to practice creating interactive dashboards with large datasets and real-time updates—similar to the dashboards used in modern SaaS products.  
 
-##Author
+---
 
-Built by Vishal as a practice project for learning modern React + data visualization dashboards.
+## Author
 
-##What This Project Demonstrates
-1. Interactive Charts
+**Vishal** – built as a practice project to learn modern React and data visualization techniques.
 
-Using Plotly.js to build interactive charts with zoom, tooltips, and dynamic data.
+---
 
-2. Custom Visualization with D3
+## What This Project Demonstrates
 
-A simple D3 bar chart showing how low-level data visualization can be created using SVG.
+### Interactive Charts
+- Built with **Plotly.js** for fully interactive charts.
+- Features include zooming, tooltips, and dynamic data updates.
 
-3. Network Graph
+### Custom Visualization with D3
+- A simple **D3 bar chart** demonstrating low-level data visualization using SVG.
+- Useful for learning how custom visualizations can be built from scratch.
 
-Using Cytoscape.js to visualize relationships between nodes.
+### Network Graph
+- Visualized with **Cytoscape.js** to display relationships between nodes.
+- Can be used for:
+  - System architecture
+  - Social networks
+  - Dependency graphs
 
-This can be useful for:
+### Large Dataset Rendering
+- Uses **react-window** to efficiently render large lists and avoid performance issues.
 
-system architecture
+### Real-Time Dashboard
+- Simulates real-time updates with charts that refresh every few seconds.
+- Demonstrates handling of live, dynamic data.
 
-social networks
+---
 
-dependency graphs
+## Why I Built This
 
-4. Large Dataset Rendering
+I wanted to explore how modern dashboards manage:  
 
-Rendering large lists efficiently using react-window to avoid performance issues.
-5. Real-Time Dashboard
+- Complex visualizations  
+- Large datasets  
+- Real-time data  
+- Integrating multiple visualization libraries in one application  
 
-A chart that updates every few seconds to simulate real-time data updates.
+This project helped me understand how tools like **D3**, **Plotly**, and **Cytoscape** can work together in a **Next.js** project.
 
-##Why I Built This
+---
 
-I wanted to explore how modern dashboards handle:
+## Possible Improvements
 
-complex visualizations
+Some features I may add in the future:  
 
-large datasets
-
-real-time data
-
-multiple visualization libraries in one project
-
-This project helped me understand how tools like D3, Plotly, and Cytoscape can be used together in a Next.js application.
-
-
-#Possible Improvements
-
-Some things I may add later:
-
-WebSocket based real-time updates
-
-filtering and search
-
-authentication
-
-better dashboard layout
+- Real-time updates using **WebSockets**  
+- Filtering and search functionality  
+- User authentication  
+- Improved dashboard layout and design  
