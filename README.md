@@ -4,6 +4,7 @@ A small, interactive data visualization dashboard built with **Next.js** and **R
 
 I built this project to practice creating interactive dashboards with large datasets and real-time updates—similar to the dashboards used in modern SaaS products.  
 
+**live link** - https://cloud-dashboard1.vercel.app/
 ---
 
 ## Author
